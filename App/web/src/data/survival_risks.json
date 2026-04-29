@@ -1,0 +1,50 @@
+[
+  {
+    "id": "high_risk",
+    "level": "High Risk",
+    "description": "Species endangered. Immediate conservation action required.",
+    "color": "text-red-500",
+    "bg": "bg-red-500/10",
+    "border": "border-red-500/30",
+    "icon": "AlertTriangle",
+    "criteria": {
+      "pollution_min": 70,
+      "plastic": true,
+      "coral_condition": "destroyed",
+      "fishing_level": "high",
+      "oxygen_max": 4
+    }
+  },
+  {
+    "id": "moderate_risk",
+    "level": "Moderate Risk",
+    "description": "Some environmental stress detected. Monitoring advised.",
+    "color": "text-yellow-500",
+    "bg": "bg-yellow-500/10",
+    "border": "border-yellow-500/30",
+    "icon": "AlertTriangle",
+    "criteria": {
+      "pollution_min": 40,
+      "plastic": false,
+      "coral_condition": "degraded",
+      "fishing_level": "medium",
+      "oxygen_max": 5
+    }
+  },
+  {
+    "id": "low_risk",
+    "level": "Low Risk",
+    "description": "Healthy marine environment. Conditions are optimal for survival.",
+    "color": "text-green-500",
+    "bg": "bg-green-500/10",
+    "border": "border-green-500/30",
+    "icon": "CheckCircle2",
+    "criteria": {
+      "pollution_max": 40,
+      "plastic": false,
+      "coral_condition": "healthy",
+      "fishing_level": "low",
+      "oxygen_min": 5
+    }
+  }
+]

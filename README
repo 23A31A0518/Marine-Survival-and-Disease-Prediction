@@ -1,0 +1,113 @@
+# 🌊 Marine Animal Survival & Disease Prediction System
+
+## 📌 Overview
+
+This project is a **Machine Learning-based web application** that predicts:
+
+* 🐟 **Survival chances of marine animals**
+* 🦠 **Possible diseases affecting marine life**
+
+The system uses environmental and biological parameters to provide intelligent predictions, helping in **marine conservation and ecosystem monitoring**.
+
+---
+
+## 🚀 Features
+
+* 🌊 Deep ocean themed UI (clean & modern design)
+* 📊 Survival prediction using environmental factors
+* 🦠 Disease prediction based on symptoms
+* 🧠 Machine Learning models (Random Forest)
+* 🖥️ Interactive web app using Streamlit
+* 📁 Organized tab-based interface
+
+---
+
+## 🧠 How It Works
+
+The system takes the following inputs:
+
+* Temperature 🌡️
+* pH Level ⚗️
+* Oxygen Level 💨
+* Pollution Level 🏭
+* Symptoms 🦠
+
+### 🔍 Predictions:
+
+* **Survival** → Yes / No
+* **Disease** → Healthy / Parasite / Bacterial
+
+---
+
+## 🛠️ Tech Stack
+
+* **Frontend:** Streamlit
+* **Backend:** Python
+* **ML Library:** Scikit-learn
+* **Data Processing:** Pandas, NumPy
+
+---
+
+## 📊 Example Input & Output
+
+### Input:
+
+* Temperature: 26
+* pH: 7.4
+* Oxygen: 6.5
+* Pollution: 40
+* Symptoms: none
+
+### Output:
+
+```
+Survival Prediction: Yes
+Disease Prediction: Healthy
+```
+
+---
+
+## 🌍 Applications
+
+* Marine ecosystem monitoring
+* Fisheries management
+* Environmental research
+* Early disease detection in aquatic life
+
+---
+
+## 🔥 Future Enhancements
+
+* 📡 Real-time ocean data integration
+* 📊 Accuracy metrics & visualizations
+* 🧠 Deep learning models
+* 📍 Geo-mapping of risk zones
+* 📱 Mobile-friendly UI
+
+---
+
+## 👩‍💻 Author
+
+**Yasaswini Manchala**
+
+---
+
+## ⭐ Support
+
+If you like this project:
+
+* ⭐ Star the repository
+* 🍴 Fork it
+* 📢 Share with others
+
+---
+
+## 📜 License
+
+This project is open-source and available under the **MIT License**.
+
+---
+
+## 💡 Note
+
+This project uses a **simulated dataset** for demonstration purposes. It can be extended with real-world marine datasets for higher accuracy.

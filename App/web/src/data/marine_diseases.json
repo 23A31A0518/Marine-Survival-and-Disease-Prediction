@@ -1,0 +1,114 @@
+[
+  {
+    "id": "coral_bleaching",
+    "name": "Coral Bleaching Disease",
+    "description": "High probability of coral bleaching due to thermal stress and environmental factors.",
+    "color": "text-orange-500",
+    "bg": "bg-orange-500/10",
+    "border": "border-orange-500/30",
+    "symptoms": ["bleaching"],
+    "habitat": ["coral"],
+    "environmental_factors": {
+      "temp_range": [28, 35],
+      "pollution_threshold": 40,
+      "oxygen_min": 3
+    },
+    "affected_species": ["corals", "anemones"]
+  },
+  {
+    "id": "fibropapillomatosis",
+    "name": "Sea Turtle Fibropapillomatosis",
+    "description": "Symptoms align with FP virus, often exacerbated by poor water quality.",
+    "color": "text-red-500",
+    "bg": "bg-red-500/10",
+    "border": "border-red-500/30",
+    "symptoms": ["lesions"],
+    "habitat": ["open_sea"],
+    "environmental_factors": {
+      "temp_range": [25, 32],
+      "pollution_threshold": 50,
+      "oxygen_min": 4
+    },
+    "affected_species": ["sea turtles", "marine mammals"]
+  },
+  {
+    "id": "bacterial_infection",
+    "name": "Bacterial Fish Infection",
+    "description": "Likely bacterial outbreak (e.g., Vibrio) due to compromised immune systems from pollution.",
+    "color": "text-yellow-500",
+    "bg": "bg-yellow-500/10",
+    "border": "border-yellow-500/30",
+    "symptoms": ["spots", "lesions"],
+    "habitat": ["coral", "open_sea"],
+    "environmental_factors": {
+      "temp_range": [20, 30],
+      "pollution_threshold": 60,
+      "oxygen_min": 3
+    },
+    "affected_species": ["fish", "shellfish"]
+  },
+  {
+    "id": "white_band_disease",
+    "name": "White Band Disease",
+    "description": "Bacterial infection causing tissue loss in corals, linked to environmental stress.",
+    "color": "text-red-500",
+    "bg": "bg-red-500/10",
+    "border": "border-red-500/30",
+    "symptoms": ["lesions", "bleaching"],
+    "habitat": ["coral"],
+    "environmental_factors": {
+      "temp_range": [26, 32],
+      "pollution_threshold": 55,
+      "oxygen_min": 4
+    },
+    "affected_species": ["corals"]
+  },
+  {
+    "id": "skin_necrosis",
+    "name": "Skin Necrosis",
+    "description": "Tissue death in marine mammals, often caused by bacterial or viral infections.",
+    "color": "text-red-500",
+    "bg": "bg-red-500/10",
+    "border": "border-red-500/30",
+    "symptoms": ["lesions"],
+    "habitat": ["open_sea"],
+    "environmental_factors": {
+      "temp_range": [15, 25],
+      "pollution_threshold": 70,
+      "oxygen_min": 5
+    },
+    "affected_species": ["marine mammals", "fish"]
+  },
+  {
+    "id": "parasitic_infection",
+    "name": "Parasitic Infection",
+    "description": "External parasites causing skin damage and secondary infections.",
+    "color": "text-yellow-500",
+    "bg": "bg-yellow-500/10",
+    "border": "border-yellow-500/30",
+    "symptoms": ["spots"],
+    "habitat": ["coral", "open_sea"],
+    "environmental_factors": {
+      "temp_range": [22, 28],
+      "pollution_threshold": 45,
+      "oxygen_min": 4
+    },
+    "affected_species": ["fish", "crustaceans"]
+  },
+  {
+    "id": "healthy",
+    "name": "Healthy Marine Species",
+    "description": "No major disease indicators detected based on current symptoms and parameters.",
+    "color": "text-green-500",
+    "bg": "bg-green-500/10",
+    "border": "border-green-500/30",
+    "symptoms": [],
+    "habitat": ["coral", "open_sea"],
+    "environmental_factors": {
+      "temp_range": [18, 28],
+      "pollution_threshold": 30,
+      "oxygen_min": 5
+    },
+    "affected_species": ["all marine species"]
+  }
+]
